@@ -4,6 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>JUDÁ Indumentaria | Catálogo Oficial</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JUDÁ Indumentaria">
+  <meta property="og:title" content="JUDÁ Indumentaria | Catálogo Oficial">
+  <meta property="og:description" content="Consultá stock por talle y color en tiempo real y armá tu pedido por WhatsApp.">
+  <meta property="og:url" content="https://cat-logo-jud-indumentaria.vercel.app/">
+  <meta property="og:image" content="https://cat-logo-jud-indumentaria.vercel.app/logo-juda.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Logo oficial de JUDÁ Indumentaria">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://cat-logo-jud-indumentaria.vercel.app/logo-juda.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
@@ -484,7 +494,7 @@
       <button onclick="setCat('Buzos')">BUZOS</button>
       <button onclick="setCat('Camperas Deportivas')">CAMPERAS DEPORTIVAS</button>
       <button onclick="setCat('Chalecos')">CHALECOS</button>
-      <button onclick="setCat('Abrigos')">ABRIGOS</button>
+      <button onclick="setCat('Ojotas')">OJOTAS</button>
       <button onclick="setCat('Boxers')">BOXERS</button>
       <button onclick="setCat('Gorras')">GORRAS</button>
       <button onclick="setCat('Accesorios')">ACCESORIOS</button>
@@ -514,7 +524,7 @@
       <button onclick="setCat('Buzos')">BUZOS</button>
       <button onclick="setCat('Camperas Deportivas')">CAMPERAS DEPORTIVAS</button>
       <button onclick="setCat('Chalecos')">CHALECOS</button>
-      <button onclick="setCat('Abrigos')">ABRIGOS</button>
+      <button onclick="setCat('Ojotas')">OJOTAS</button>
       <button onclick="setCat('Boxers')">BOXERS</button>
       <button onclick="setCat('Gorras')">GORRAS</button>
       <button onclick="setCat('Accesorios')">ACCESORIOS</button>
@@ -607,14 +617,14 @@
       "Buzos",
       "Camperas Deportivas",
       "Chalecos",
-      "Abrigos",
+      "Ojotas",
       "Boxers",
       "Gorras",
       "Accesorios"
     ];
     const DEFAULT_IMG = "./logo-juda.png";
     const FALLBACK_IMG = "https://i.ibb.co/yFHm19Dp/1002454947.jpg";
-    const CACHE_KEY = "juda_catalog_cache_v1";
+    const CACHE_KEY = "juda_catalog_cache_v2";
     const BATCH_SIZE = 24;
 
     let products = [];
@@ -1208,7 +1218,7 @@
 
             headerNames.forEach((h, idx) => {
               const clean = h.replace("Stock_", "").trim();
-              if (["35","36","37","38","39","40","41","42","43","44","28","30","32","34","46","48","50","52","54","XS","S","M","L","XL","XXL","XXXL","Unico","Único","Stock_Unico"].includes(clean)) {
+              if (["35","36","37","38","39","40","41","42","43","44","45","28","30","32","34","46","48","50","52","54","XS","S","M","L","XL","XXL","XXXL","Unico","Único","Stock_Unico"].includes(clean)) {
                 sizeCols.push({ idx, label: clean.replace("Stock_", "") });
               } else if (h) {
                 colMap[h] = idx;
